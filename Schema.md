@@ -8,3 +8,6 @@ Users
 | category_id  | integer        | |
 | location     | string         | not null |
 | group_id     | integer        | |
+| updated_at   | timestamp      | not null |
+| created_at   | timestamp      | not null |
+| session_token| string         | not null |
