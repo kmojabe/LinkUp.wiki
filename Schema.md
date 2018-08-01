@@ -1,6 +1,7 @@
 Users
 
 | Column Name | Data-Type | Details |
-| :---         |     :---:      |    :---:      |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+| :---         |     :---:      |    :---:                 |
+| id           | integer        | not null, primary key    |
+| username     | string         | not null, indexed      |
+| email        | string         | not null, indexed, unique |
