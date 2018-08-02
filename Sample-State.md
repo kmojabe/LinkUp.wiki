@@ -1,6 +1,3 @@
-```json
-{
-"some" : "JSON"
-
-}
+```javascript
+{ "some": "json" }
 ```
