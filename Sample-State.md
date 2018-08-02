@@ -1,3 +1,6 @@
 ```json
-HERE
+{
+"some" : "JSON"
+
+}
 ```
