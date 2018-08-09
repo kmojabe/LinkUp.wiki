@@ -5,9 +5,7 @@ Users
 | id           | integer        | not null, primary key    |
 | username     | string         | not null, indexed      |
 | email        | string         | not null, indexed, unique |
-| category_id  | integer        | |
 | location     | string         | not null |
-| group_id     | integer        | |
 | updated_at   | timestamp      | not null |
 | created_at   | timestamp      | not null |
 | session_token| string         | not null |
@@ -20,11 +18,22 @@ Group
 | group_name   | string         | not null, indexed      |
 | email        | string         | not null, indexed, unique |
 | location     | string         | not null |
-| group_id     | integer        | |
+| moderator_id | integer        | not null|
 | updated_at   | timestamp      | not null |
-| photo_url    | string         | |
 | created_at   | timestamp      | not null |
 | category_id  | string         | not null |
+
+JoinUserGroup
+| Column Name | Data-Type | Details |
+| :---         |     :---:      |    :---:                 |
+| id           | integer        | not null, primary key    |
+| user_id      | group_id       | |
+
+JoinUserCategory
+| Column Name | Data-Type | Details |
+| :---         |     :---:      |    :---:                 |
+| id           | integer        | not null, primary key    |
+| user_id      | category_id       | |
 
 
 Event
@@ -32,9 +41,11 @@ Event
 | Column Name | Data-Type | Details |
 | :---         |     :---:      |    :---:                 |
 | id           | integer        | not null, primary key    |
-| username     | string         | not null, indexed      |
+| name         | string         | not null, indexed      |
+| group_id     | integer         | not null |
+| moderator_id | integer         | not null |
 | location     | string         | not null |
-| member_id    | integer        | |
+| creator_id   | integer        | |
 | updated_at   | timestamp      | not null |
 | created_at   | timestamp      | not null |
  
@@ -53,5 +64,6 @@ Category
 | Column Name | Data-Type | Details |
 | :---         |     :---:      |    :---:                 |
 | id           | integer        | not null, primary key    |
+| name         | string         | not null |
 | updated_at   | timestamp      | not null |
 | created_at   | timestamp      | not null |
