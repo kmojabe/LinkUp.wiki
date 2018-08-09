@@ -24,12 +24,14 @@ Group
 | category_id  | string         | not null |
 
 JoinUserGroup
+
 | Column Name | Data-Type | Details |
 | :---         |     :---:      |    :---:                 |
 | id           | integer        | not null, primary key    |
 | user_id      | group_id       | |
 
 JoinUserCategory
+
 | Column Name | Data-Type | Details |
 | :---         |     :---:      |    :---:                 |
 | id           | integer        | not null, primary key    |
